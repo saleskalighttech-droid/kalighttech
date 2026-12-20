@@ -1,0 +1,22 @@
+# Kalight Tech
+
+> Kalight Tech is a digital marketing agency and software development company with offices in Visakhapatnam, India and Ras Al Khaimah, UAE. We serve clients worldwide.
+
+## Services
+- [Web & App Development Company](https://www.kalighttech.com/development-services/): Kalight Tech is a software development company building websites, iOS and Android mobile apps and custom web applications for businesses worldwide.
+- [Digital Marketing Services & Agency](https://www.kalighttech.com/digital-marketing-services/): Kalight Tech is a digital marketing agency offering SEO, SEM, social media, local AEO and GEO, lead generation and influencer marketing worldwide.
+- [SEO, AEO & GEO Services Company](https://www.kalighttech.com/seo-services/): Kalight Tech’s SEO services cover technical SEO, content, link building, AEO and GEO, so your business ranks on Google and is cited in AI answers worldwide.
+- [SEM & PPC Management: Google Ads Experts](https://www.kalighttech.com/sem-ppc-services/): Kalight Tech manages Google Ads, Microsoft Advertising and Shopping campaigns built for qualified leads, sales and return on ad spend for businesses worldwide.
+- [Social Media Marketing Company](https://www.kalighttech.com/social-media-marketing/): Kalight Tech runs organic and paid social media marketing on LinkedIn, Instagram, Facebook, YouTube and X to build awareness, engagement and leads worldwide.
+- [Social Media Optimisation (SMO) Services](https://www.kalighttech.com/social-media-optimisation/): Kalight Tech’s social media optimisation (SMO) services fix your profiles, bios, links and sharing signals so people, search engines and AI tools trust your brand.
+- [Local SEO, AEO & GEO Services](https://www.kalighttech.com/local-seo-aeo-geo/): Kalight Tech’s local SEO, AEO and GEO services grow your visibility in Google Maps, voice answers and AI recommendations for every location you serve.
+- [B2B & B2C Lead Generation Services](https://www.kalighttech.com/lead-generation-services/): Kalight Tech’s lead generation services combine search, social, content and outreach to deliver qualified B2B and B2C leads, measured by cost per lead.
+- [Influencer Marketing Agency](https://www.kalighttech.com/influencer-marketing/): Kalight Tech’s influencer marketing services match your brand with the right creators, manage campaigns and track reach, clicks and sales worldwide.
+- [Website Development Company](https://www.kalighttech.com/website-development/): Kalight Tech builds fast, secure, mobile-friendly websites and online stores that are SEO, AEO and GEO ready from day one and turn visitors into customers.
+- [iOS & Android App Development Company](https://www.kalighttech.com/mobile-app-development/): Kalight Tech designs, builds and launches native and cross-platform iOS and Android apps, from prototype to the App Store and Google Play, for businesses worldwide.
+- [Web Application Development Company](https://www.kalighttech.com/web-application-development/): Kalight Tech builds secure, scalable web applications, SaaS platforms, customer portals and dashboards, with cloud hosting and DevOps, for businesses worldwide.
+- [Website & App Maintenance Services](https://www.kalighttech.com/maintenance-support-services/): Kalight Tech’s maintenance and support keeps websites, mobile apps and web applications secure, fast and online, with monitoring, updates, backups and quick fixes.
+
+## Contact
+- Email: info@kalighttech.com
+- Website: https://www.kalighttech.com/
